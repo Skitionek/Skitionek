@@ -4,9 +4,9 @@
 **Total PRs:** 632 | **Repos(≥1 Merged PR):** 80 | **Showing Repos:** 5
 | Repository | Stars | PR Numbers |
 | --- | ---: | --- |
-| [wkentaro/gdown](https://github.com/wkentaro/gdown) | 5537 ⭐ | [#246](https://github.com/wkentaro/gdown/pull/246), [#244](https://github.com/wkentaro/gdown/pull/244) |
-| [oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) | 2681 ⭐ | [#3486](https://github.com/oxsecurity/megalinter/pull/3486) |
-| [nf-core/rnaseq](https://github.com/nf-core/rnaseq) | 1421 ⭐ | [#1983](https://github.com/nf-core/rnaseq/pull/1983), [#1982](https://github.com/nf-core/rnaseq/pull/1982) |
+| [wkentaro/gdown](https://github.com/wkentaro/gdown) | 5535 ⭐ | [#246](https://github.com/wkentaro/gdown/pull/246), [#244](https://github.com/wkentaro/gdown/pull/244) |
+| [oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) | 2683 ⭐ | [#3486](https://github.com/oxsecurity/megalinter/pull/3486) |
+| [nf-core/rnaseq](https://github.com/nf-core/rnaseq) | 1422 ⭐ | [#1983](https://github.com/nf-core/rnaseq/pull/1983), [#1982](https://github.com/nf-core/rnaseq/pull/1982) |
 | [actions/javascript-action](https://github.com/actions/javascript-action) | 1198 ⭐ | [#629](https://github.com/actions/javascript-action/pull/629), [#418](https://github.com/actions/javascript-action/pull/418) |
 | [timqian/gql-generator](https://github.com/timqian/gql-generator) | 387 ⭐ | [#82](https://github.com/timqian/gql-generator/pull/82) |
 
